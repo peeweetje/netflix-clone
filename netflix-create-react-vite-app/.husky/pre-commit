@@ -1,0 +1,2 @@
+npx ultracite format
+pnpm run test:e2e
